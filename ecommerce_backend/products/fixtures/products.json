@@ -1,0 +1,2582 @@
+[
+  {
+    "model": "products.category",
+    "pk": 1,
+    "fields": {
+      "name": "Garments"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 1,
+    "fields": {
+      "p_name": "Cotton T-Shirt",
+      "category": 1,
+      "desc": "Premium cotton blend t-shirt with breathable fabric. Perfect for casual wear and all-day comfort.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493162Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 2,
+    "fields": {
+      "p_name": "Slim Fit Jeans",
+      "category": 1,
+      "desc": "Stylish slim fit denim jeans with stretchable fabric and modern wash.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493175Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 3,
+    "fields": {
+      "p_name": "Wool Scarf",
+      "category": 1,
+      "desc": "Soft wool blend scarf with elegant patterns. Keeps you warm in winter.",
+      "price": "349.00",
+      "date": "2026-02-18T08:35:02.493176Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 4,
+    "fields": {
+      "p_name": "Winter Jacket",
+      "category": 1,
+      "desc": "Water-resistant winter jacket with insulated lining and adjustable hood.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493177Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 5,
+    "fields": {
+      "p_name": "Fleece Hoodie",
+      "category": 1,
+      "desc": "Cozy fleece hoodie with kangaroo pocket. Perfect for lounging or layering.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493178Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 6,
+    "fields": {
+      "p_name": "Embroidered Kurta",
+      "category": 1,
+      "desc": "Traditional cotton kurta with intricate embroidery for special occasions.",
+      "price": "1199.00",
+      "date": "2026-02-18T08:35:02.493179Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 7,
+    "fields": {
+      "p_name": "Formal Shirt",
+      "category": 1,
+      "desc": "Wrinkle-free formal cotton shirt suitable for office and business meetings.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493180Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 8,
+    "fields": {
+      "p_name": "Slim Fit Blazer",
+      "category": 1,
+      "desc": "Tailored blazer with premium fabric for a professional look.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493181Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 9,
+    "fields": {
+      "p_name": "Knitted Sweater",
+      "category": 1,
+      "desc": "Warm wool sweater with ribbed texture. Stylish for cold weather.",
+      "price": "1099.00",
+      "date": "2026-02-18T08:35:02.493182Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 10,
+    "fields": {
+      "p_name": "Athletic Shorts",
+      "category": 1,
+      "desc": "Lightweight sports shorts with moisture-wicking fabric for workouts.",
+      "price": "449.00",
+      "date": "2026-02-18T08:35:02.493183Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 11,
+    "fields": {
+      "p_name": "Sports Tracksuit",
+      "category": 1,
+      "desc": "Complete tracksuit set with breathable material for training sessions.",
+      "price": "1799.00",
+      "date": "2026-02-18T08:35:02.493183Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 12,
+    "fields": {
+      "p_name": "Pleated Skirt",
+      "category": 1,
+      "desc": "Versatile pleated midi skirt with elastic waist for comfortable wear.",
+      "price": "699.00",
+      "date": "2026-02-18T08:35:02.493184Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 13,
+    "fields": {
+      "p_name": "Sleeveless Top",
+      "category": 1,
+      "desc": "Trendy sleeveless top with modern print and flowing fabric.",
+      "price": "549.00",
+      "date": "2026-02-18T08:35:02.493185Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 14,
+    "fields": {
+      "p_name": "Trench Coat",
+      "category": 1,
+      "desc": "Classic long trench coat with belt closure for elegant style.",
+      "price": "4299.00",
+      "date": "2026-02-18T08:35:02.493186Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 15,
+    "fields": {
+      "p_name": "Evening Dress",
+      "category": 1,
+      "desc": "Elegant party dress with flowing silhouette for special events.",
+      "price": "2199.00",
+      "date": "2026-02-18T08:35:02.493187Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 2,
+    "fields": {
+      "name": "Electronics"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 16,
+    "fields": {
+      "p_name": "Gaming Laptop",
+      "category": 2,
+      "desc": "High-performance laptop with Intel i7, 16GB RAM, and dedicated graphics.",
+      "price": "75999.00",
+      "date": "2026-02-18T08:35:02.493189Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 17,
+    "fields": {
+      "p_name": "Wireless Headphones",
+      "category": 2,
+      "desc": "Noise-cancelling Bluetooth headphones with 30-hour battery life.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493190Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 18,
+    "fields": {
+      "p_name": "4K Smart TV",
+      "category": 2,
+      "desc": "55-inch 4K UHD Smart TV with HDR and built-in streaming apps.",
+      "price": "42999.00",
+      "date": "2026-02-18T08:35:02.493191Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 19,
+    "fields": {
+      "p_name": "DSLR Camera",
+      "category": 2,
+      "desc": "Professional 24MP DSLR camera with 4K video recording capability.",
+      "price": "54999.00",
+      "date": "2026-02-18T08:35:02.493192Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 20,
+    "fields": {
+      "p_name": "Portable Speaker",
+      "category": 2,
+      "desc": "Waterproof Bluetooth speaker with 360-degree sound and 12-hour battery.",
+      "price": "1899.00",
+      "date": "2026-02-18T08:35:02.493193Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 21,
+    "fields": {
+      "p_name": "Android Tablet",
+      "category": 2,
+      "desc": "10-inch tablet with 128GB storage perfect for media and productivity.",
+      "price": "22999.00",
+      "date": "2026-02-18T08:35:02.493193Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 22,
+    "fields": {
+      "p_name": "WiFi Router",
+      "category": 2,
+      "desc": "Dual-band AC1900 router with extended range for home networking.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493194Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 23,
+    "fields": {
+      "p_name": "Mechanical Keyboard",
+      "category": 2,
+      "desc": "RGB gaming keyboard with tactile switches and programmable keys.",
+      "price": "4499.00",
+      "date": "2026-02-18T08:35:02.493195Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 24,
+    "fields": {
+      "p_name": "Wireless Mouse",
+      "category": 2,
+      "desc": "Ergonomic wireless mouse with adjustable DPI and silent clicks.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493196Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 25,
+    "fields": {
+      "p_name": "Gaming Monitor",
+      "category": 2,
+      "desc": "27-inch 144Hz monitor with 1ms response time for competitive gaming.",
+      "price": "18999.00",
+      "date": "2026-02-18T08:35:02.493197Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 26,
+    "fields": {
+      "p_name": "Fast Charge Power Bank",
+      "category": 2,
+      "desc": "20000mAh power bank with fast charging and dual USB ports.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493198Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 27,
+    "fields": {
+      "p_name": "USB-C Charger",
+      "category": 2,
+      "desc": "65W fast charger compatible with laptops, phones, and tablets.",
+      "price": "1599.00",
+      "date": "2026-02-18T08:35:02.493200Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 28,
+    "fields": {
+      "p_name": "GPS Drone",
+      "category": 2,
+      "desc": "4K camera drone with 30-minute flight time and intelligent modes.",
+      "price": "29999.00",
+      "date": "2026-02-18T08:35:02.493201Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 29,
+    "fields": {
+      "p_name": "PlayStation 5",
+      "category": 2,
+      "desc": "Next-gen gaming console with 1TB SSD and 4K gaming capability.",
+      "price": "49999.00",
+      "date": "2026-02-18T08:35:02.493202Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 30,
+    "fields": {
+      "p_name": "Fitness Smartwatch",
+      "category": 2,
+      "desc": "Advanced smartwatch with heart rate, GPS, and sleep tracking.",
+      "price": "11999.00",
+      "date": "2026-02-18T08:35:02.493202Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 3,
+    "fields": {
+      "name": "Footwear"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 31,
+    "fields": {
+      "p_name": "Running Shoes",
+      "category": 3,
+      "desc": "Lightweight cushioned running shoes with breathable mesh upper.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493204Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 32,
+    "fields": {
+      "p_name": "Leather Sandals",
+      "category": 3,
+      "desc": "Comfortable leather sandals with adjustable straps for summer.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493205Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 33,
+    "fields": {
+      "p_name": "Oxford Shoes",
+      "category": 3,
+      "desc": "Classic leather oxford shoes with polished finish for formal wear.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493205Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 34,
+    "fields": {
+      "p_name": "Casual Sneakers",
+      "category": 3,
+      "desc": "Versatile casual sneakers with cushioned insole for all-day comfort.",
+      "price": "1799.00",
+      "date": "2026-02-18T08:35:02.493206Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 35,
+    "fields": {
+      "p_name": "Trekking Boots",
+      "category": 3,
+      "desc": "Rugged waterproof boots with anti-slip sole for outdoor adventures.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493207Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 36,
+    "fields": {
+      "p_name": "Beach Flip Flops",
+      "category": 3,
+      "desc": "Soft rubber flip flops with arch support for beach and pool.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493208Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 37,
+    "fields": {
+      "p_name": "Suede Loafers",
+      "category": 3,
+      "desc": "Premium suede loafers with cushioned footbed and slip-on design.",
+      "price": "2299.00",
+      "date": "2026-02-18T08:35:02.493209Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 38,
+    "fields": {
+      "p_name": "Stiletto Heels",
+      "category": 3,
+      "desc": "Elegant high heels with pointed toe for formal occasions.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493211Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 39,
+    "fields": {
+      "p_name": "Memory Foam Slippers",
+      "category": 3,
+      "desc": "Ultra-comfortable indoor slippers with memory foam cushioning.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493212Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 40,
+    "fields": {
+      "p_name": "Garden Clogs",
+      "category": 3,
+      "desc": "Waterproof clogs with ventilation holes for gardening and casual wear.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493213Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 41,
+    "fields": {
+      "p_name": "Training Shoes",
+      "category": 3,
+      "desc": "Multi-sport training shoes with responsive cushioning and stability.",
+      "price": "2799.00",
+      "date": "2026-02-18T08:35:02.493214Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 42,
+    "fields": {
+      "p_name": "Handcrafted Leather Shoes",
+      "category": 3,
+      "desc": "Genuine leather shoes with handcrafted details and premium finish.",
+      "price": "3999.00",
+      "date": "2026-02-18T08:35:02.493215Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 43,
+    "fields": {
+      "p_name": "Canvas Sneakers",
+      "category": 3,
+      "desc": "Classic canvas shoes with rubber sole for everyday casual wear.",
+      "price": "999.00",
+      "date": "2026-02-18T08:35:02.493216Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 44,
+    "fields": {
+      "p_name": "Chelsea Boots",
+      "category": 3,
+      "desc": "Stylish ankle boots with elastic side panels and comfortable fit.",
+      "price": "2899.00",
+      "date": "2026-02-18T08:35:02.493216Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 45,
+    "fields": {
+      "p_name": "Skateboard Shoes",
+      "category": 3,
+      "desc": "Durable skate shoes with reinforced toe and grippy sole.",
+      "price": "2199.00",
+      "date": "2026-02-18T08:35:02.493217Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 4,
+    "fields": {
+      "name": "Watches"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 46,
+    "fields": {
+      "p_name": "Digital Sports Watch",
+      "category": 4,
+      "desc": "Multi-function digital watch with stopwatch, alarm, and LED backlight.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493219Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 47,
+    "fields": {
+      "p_name": "Minimalist Analog Watch",
+      "category": 4,
+      "desc": "Classic analog watch with stainless steel case and minimalist design.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493274Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 48,
+    "fields": {
+      "p_name": "Apple Watch Series",
+      "category": 4,
+      "desc": "Advanced smartwatch with fitness tracking, ECG, and cellular connectivity.",
+      "price": "35999.00",
+      "date": "2026-02-18T08:35:02.493275Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 49,
+    "fields": {
+      "p_name": "Garmin GPS Watch",
+      "category": 4,
+      "desc": "Rugged GPS watch with heart rate monitor for extreme sports.",
+      "price": "28999.00",
+      "date": "2026-02-18T08:35:02.493277Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 50,
+    "fields": {
+      "p_name": "Rolex Submariner",
+      "category": 4,
+      "desc": "Iconic luxury dive watch with automatic movement and sapphire crystal.",
+      "price": "850000.00",
+      "date": "2026-02-18T08:35:02.493278Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 51,
+    "fields": {
+      "p_name": "Vintage Leather Watch",
+      "category": 4,
+      "desc": "Elegant watch with genuine leather strap and Roman numeral dial.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493278Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 52,
+    "fields": {
+      "p_name": "Stainless Steel Watch",
+      "category": 4,
+      "desc": "Sleek metal bracelet watch with date function and scratch resistance.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493279Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 53,
+    "fields": {
+      "p_name": "Fitbit Fitness Tracker",
+      "category": 4,
+      "desc": "Dedicated fitness watch with calorie counter and sleep tracking.",
+      "price": "8999.00",
+      "date": "2026-02-18T08:35:02.493280Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 54,
+    "fields": {
+      "p_name": "Pilot Chronograph",
+      "category": 4,
+      "desc": "Aviation-inspired chronograph with multiple sub-dials and stopwatch.",
+      "price": "12999.00",
+      "date": "2026-02-18T08:35:02.493281Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 55,
+    "fields": {
+      "p_name": "Dive Watch 300M",
+      "category": 4,
+      "desc": "Professional dive watch with 300m water resistance and rotating bezel.",
+      "price": "15999.00",
+      "date": "2026-02-18T08:35:02.493282Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 56,
+    "fields": {
+      "p_name": "Cartoon Kids Watch",
+      "category": 4,
+      "desc": "Colorful kids watch with cartoon characters and easy-to-read dial.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493283Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 57,
+    "fields": {
+      "p_name": "Dress Watch Gold",
+      "category": 4,
+      "desc": "Timeless dress watch with ultra-thin profile and gold-tone finish.",
+      "price": "6999.00",
+      "date": "2026-02-18T08:35:02.493284Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 58,
+    "fields": {
+      "p_name": "Couple Watch Set",
+      "category": 4,
+      "desc": "Matching his and hers watches with complementary designs in gift box.",
+      "price": "5499.00",
+      "date": "2026-02-18T08:35:02.493285Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 59,
+    "fields": {
+      "p_name": "Eco-Drive Solar Watch",
+      "category": 4,
+      "desc": "Eco-friendly solar-powered watch that never needs battery replacement.",
+      "price": "9999.00",
+      "date": "2026-02-18T08:35:02.493285Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 60,
+    "fields": {
+      "p_name": "Limited Edition Designer",
+      "category": 4,
+      "desc": "Exclusive designer watch with unique aesthetics and limited production.",
+      "price": "45999.00",
+      "date": "2026-02-18T08:35:02.493286Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 5,
+    "fields": {
+      "name": "Books"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 61,
+    "fields": {
+      "p_name": "Python Crash Course",
+      "category": 5,
+      "desc": "Complete Python guide from basics to advanced with practical projects.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493288Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 62,
+    "fields": {
+      "p_name": "Django for Beginners",
+      "category": 5,
+      "desc": "Step-by-step Django tutorial for building robust web applications.",
+      "price": "749.00",
+      "date": "2026-02-18T08:35:02.493289Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 63,
+    "fields": {
+      "p_name": "React Master Class",
+      "category": 5,
+      "desc": "Master React.js with hooks, components, and modern development patterns.",
+      "price": "699.00",
+      "date": "2026-02-18T08:35:02.493289Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 64,
+    "fields": {
+      "p_name": "Data Structures & Algorithms",
+      "category": 5,
+      "desc": "Comprehensive guide to data structures with implementation examples.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493290Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 65,
+    "fields": {
+      "p_name": "Algorithm Design Manual",
+      "category": 5,
+      "desc": "Classic algorithms textbook with complexity analysis and optimization.",
+      "price": "1099.00",
+      "date": "2026-02-18T08:35:02.493291Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 66,
+    "fields": {
+      "p_name": "Hands-On Machine Learning",
+      "category": 5,
+      "desc": "Practical ML guide with Python, scikit-learn, and TensorFlow examples.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493292Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 67,
+    "fields": {
+      "p_name": "Artificial Intelligence: A Modern Approach",
+      "category": 5,
+      "desc": "Comprehensive AI textbook covering fundamental concepts and techniques.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493293Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 68,
+    "fields": {
+      "p_name": "Full Stack Web Development",
+      "category": 5,
+      "desc": "Learn HTML, CSS, JavaScript, Node.js, and database programming.",
+      "price": "999.00",
+      "date": "2026-02-18T08:35:02.493294Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 69,
+    "fields": {
+      "p_name": "Database System Concepts",
+      "category": 5,
+      "desc": "Database design, SQL, normalization, and query optimization guide.",
+      "price": "849.00",
+      "date": "2026-02-18T08:35:02.493294Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 70,
+    "fields": {
+      "p_name": "Operating System Concepts",
+      "category": 5,
+      "desc": "Classic OS textbook covering processes, memory, and file systems.",
+      "price": "1199.00",
+      "date": "2026-02-18T08:35:02.493295Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 71,
+    "fields": {
+      "p_name": "Computer Networks",
+      "category": 5,
+      "desc": "Comprehensive networking guide covering TCP/IP, routing, and security.",
+      "price": "949.00",
+      "date": "2026-02-18T08:35:02.493296Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 72,
+    "fields": {
+      "p_name": "Cloud Computing Architecture",
+      "category": 5,
+      "desc": "Modern cloud guide covering AWS, Azure, and Google Cloud Platform.",
+      "price": "1149.00",
+      "date": "2026-02-18T08:35:02.493297Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 73,
+    "fields": {
+      "p_name": "Cybersecurity Essentials",
+      "category": 5,
+      "desc": "Essential security principles covering threats and defense strategies.",
+      "price": "1249.00",
+      "date": "2026-02-18T08:35:02.493298Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 74,
+    "fields": {
+      "p_name": "DevOps Handbook",
+      "category": 5,
+      "desc": "Complete DevOps guide with CI/CD, Docker, and Kubernetes.",
+      "price": "1099.00",
+      "date": "2026-02-18T08:35:02.493299Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 75,
+    "fields": {
+      "p_name": "System Design Interview",
+      "category": 5,
+      "desc": "Large-scale system design covering scalability and distributed systems.",
+      "price": "1399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 6,
+    "fields": {
+      "name": "Home Appliances"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 76,
+    "fields": {
+      "p_name": "Refrigerator 300L",
+      "category": 6,
+      "desc": "Double-door frost-free refrigerator with energy-efficient compressor.",
+      "price": "24999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 77,
+    "fields": {
+      "p_name": "Washing Machine 7kg",
+      "category": 6,
+      "desc": "Fully automatic front-load washer with multiple wash programs.",
+      "price": "19999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 78,
+    "fields": {
+      "p_name": "Microwave Oven",
+      "category": 6,
+      "desc": "Convection microwave with grill function and 25L capacity.",
+      "price": "8999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 79,
+    "fields": {
+      "p_name": "Air Conditioner 1.5 Ton",
+      "category": 6,
+      "desc": "Split AC with inverter technology for energy savings and silent operation.",
+      "price": "32999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 80,
+    "fields": {
+      "p_name": "Vacuum Cleaner",
+      "category": 6,
+      "desc": "Bagless vacuum cleaner with HEPA filter and powerful suction.",
+      "price": "7999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 81,
+    "fields": {
+      "p_name": "Water Purifier RO+UV",
+      "category": 6,
+      "desc": "Advanced water purifier with RO+UV+UF technology for safe drinking water.",
+      "price": "12999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 82,
+    "fields": {
+      "p_name": "Electric Kettle",
+      "category": 6,
+      "desc": "1.8L stainless steel kettle with auto shut-off and boil-dry protection.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 83,
+    "fields": {
+      "p_name": "Induction Cooktop",
+      "category": 6,
+      "desc": "2000W induction cooker with preset cooking menus and timer.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 84,
+    "fields": {
+      "p_name": "Air Fryer 4L",
+      "category": 6,
+      "desc": "Digital air fryer for oil-free healthy cooking with adjustable temperature.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 85,
+    "fields": {
+      "p_name": "Mixer Grinder",
+      "category": 6,
+      "desc": "750W mixer grinder with 3 jars for grinding and blending.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 86,
+    "fields": {
+      "p_name": "Iron Press Steam",
+      "category": 6,
+      "desc": "Steam iron with non-stick soleplate and vertical steam function.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 87,
+    "fields": {
+      "p_name": "Ceiling Fan 1200mm",
+      "category": 6,
+      "desc": "Energy-efficient ceiling fan with high air delivery and silent motor.",
+      "price": "1899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 88,
+    "fields": {
+      "p_name": "Room Heater",
+      "category": 6,
+      "desc": "Portable room heater with adjustable thermostat and safety features.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 89,
+    "fields": {
+      "p_name": "Coffee Maker",
+      "category": 6,
+      "desc": "Drip coffee maker with 12-cup capacity and programmable timer.",
+      "price": "3999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 90,
+    "fields": {
+      "p_name": "Dishwasher",
+      "category": 6,
+      "desc": "Compact dishwasher with multiple wash cycles and energy-efficient design.",
+      "price": "28999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 7,
+    "fields": {
+      "name": "Sports Equipment"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 91,
+    "fields": {
+      "p_name": "Yoga Mat Premium",
+      "category": 7,
+      "desc": "Non-slip yoga mat with extra cushioning for comfortable practice.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 92,
+    "fields": {
+      "p_name": "Dumbbell Set 20kg",
+      "category": 7,
+      "desc": "Adjustable dumbbell set with rubberized coating for home workouts.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 93,
+    "fields": {
+      "p_name": "Treadmill Electric",
+      "category": 7,
+      "desc": "Motorized treadmill with LED display and multiple speed settings.",
+      "price": "29999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 94,
+    "fields": {
+      "p_name": "Badminton Racket",
+      "category": 7,
+      "desc": "Lightweight carbon fiber racket for powerful smashes and quick returns.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 95,
+    "fields": {
+      "p_name": "Cricket Bat English Willow",
+      "category": 7,
+      "desc": "Professional cricket bat made from premium English willow wood.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 96,
+    "fields": {
+      "p_name": "Football Size 5",
+      "category": 7,
+      "desc": "FIFA-approved match football with superior grip and durability.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 97,
+    "fields": {
+      "p_name": "Basketball Spalding",
+      "category": 7,
+      "desc": "Official size indoor/outdoor basketball with excellent bounce.",
+      "price": "1799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 98,
+    "fields": {
+      "p_name": "Tennis Racket Pro",
+      "category": 7,
+      "desc": "Professional tennis racket with graphite frame for power and control.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 99,
+    "fields": {
+      "p_name": "Cycling Helmet",
+      "category": 7,
+      "desc": "Lightweight cycling helmet with adjustable fit and ventilation.",
+      "price": "1599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 100,
+    "fields": {
+      "p_name": "Gym Gloves",
+      "category": 7,
+      "desc": "Padded workout gloves with wrist support for weight training.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 101,
+    "fields": {
+      "p_name": "Resistance Bands Set",
+      "category": 7,
+      "desc": "5-piece resistance band set with different tension levels for exercises.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 102,
+    "fields": {
+      "p_name": "Jump Rope Speed",
+      "category": 7,
+      "desc": "Adjustable speed jump rope with ball bearing for smooth rotation.",
+      "price": "349.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 103,
+    "fields": {
+      "p_name": "Swimming Goggles",
+      "category": 7,
+      "desc": "Anti-fog swimming goggles with UV protection and adjustable strap.",
+      "price": "699.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 104,
+    "fields": {
+      "p_name": "Boxing Gloves 12oz",
+      "category": 7,
+      "desc": "Professional boxing gloves with dense padding and wrist support.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 105,
+    "fields": {
+      "p_name": "Skipping Rope Weighted",
+      "category": 7,
+      "desc": "Weighted jump rope for intense cardio and endurance training.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 8,
+    "fields": {
+      "name": "Beauty & Personal Care"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 106,
+    "fields": {
+      "p_name": "Face Cream SPF 50",
+      "category": 8,
+      "desc": "Moisturizing face cream with sun protection for daily use.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 107,
+    "fields": {
+      "p_name": "Shampoo Anti-Dandruff",
+      "category": 8,
+      "desc": "Clinically proven anti-dandruff shampoo for healthy scalp.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 108,
+    "fields": {
+      "p_name": "Hair Conditioner Deep",
+      "category": 8,
+      "desc": "Deep conditioning treatment for smooth and shiny hair.",
+      "price": "449.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 109,
+    "fields": {
+      "p_name": "Body Lotion Moisturizing",
+      "category": 8,
+      "desc": "Rich body lotion with vitamin E for soft and hydrated skin.",
+      "price": "549.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 110,
+    "fields": {
+      "p_name": "Face Wash Charcoal",
+      "category": 8,
+      "desc": "Activated charcoal face wash for deep cleansing and oil control.",
+      "price": "299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 111,
+    "fields": {
+      "p_name": "Perfume Eau De Parfum",
+      "category": 8,
+      "desc": "Long-lasting luxury perfume with floral and woody notes.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 112,
+    "fields": {
+      "p_name": "Lipstick Matte Finish",
+      "category": 8,
+      "desc": "Long-wear matte lipstick in vibrant colors with moisturizing formula.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 113,
+    "fields": {
+      "p_name": "Nail Polish Set",
+      "category": 8,
+      "desc": "12-color nail polish collection with chip-resistant formula.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 114,
+    "fields": {
+      "p_name": "Hair Dryer 1800W",
+      "category": 8,
+      "desc": "Professional hair dryer with ionic technology and multiple heat settings.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 115,
+    "fields": {
+      "p_name": "Electric Trimmer",
+      "category": 8,
+      "desc": "Rechargeable trimmer with precision blades for grooming.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 116,
+    "fields": {
+      "p_name": "Face Mask Sheet Pack",
+      "category": 8,
+      "desc": "Variety pack of 10 hydrating face masks for glowing skin.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 117,
+    "fields": {
+      "p_name": "Sunscreen Lotion SPF 50",
+      "category": 8,
+      "desc": "Water-resistant sunscreen with broad-spectrum protection.",
+      "price": "649.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 118,
+    "fields": {
+      "p_name": "Makeup Remover Wipes",
+      "category": 8,
+      "desc": "Gentle makeup remover wipes with aloe vera for sensitive skin.",
+      "price": "249.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 119,
+    "fields": {
+      "p_name": "Hair Serum Anti-Frizz",
+      "category": 8,
+      "desc": "Lightweight hair serum for frizz control and shine.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 120,
+    "fields": {
+      "p_name": "Deodorant Roll-On",
+      "category": 8,
+      "desc": "48-hour protection roll-on deodorant with fresh fragrance.",
+      "price": "199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 9,
+    "fields": {
+      "name": "Toys & Games"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 121,
+    "fields": {
+      "p_name": "LEGO Classic Set",
+      "category": 9,
+      "desc": "Creative LEGO building blocks set with 1000+ pieces for endless fun.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 122,
+    "fields": {
+      "p_name": "Remote Control Car",
+      "category": 9,
+      "desc": "High-speed RC car with rechargeable battery and 50m range.",
+      "price": "1899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 123,
+    "fields": {
+      "p_name": "Board Game Monopoly",
+      "category": 9,
+      "desc": "Classic Monopoly board game for family entertainment.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 124,
+    "fields": {
+      "p_name": "Puzzle 1000 Pieces",
+      "category": 9,
+      "desc": "Challenging jigsaw puzzle with beautiful landscape artwork.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 125,
+    "fields": {
+      "p_name": "Action Figure Superhero",
+      "category": 9,
+      "desc": "Poseable superhero action figure with accessories and cape.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 126,
+    "fields": {
+      "p_name": "Doll House Wooden",
+      "category": 9,
+      "desc": "3-story wooden dollhouse with furniture and accessories included.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 127,
+    "fields": {
+      "p_name": "Soft Teddy Bear Large",
+      "category": 9,
+      "desc": "Cuddly teddy bear with soft plush material, perfect gift for kids.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 128,
+    "fields": {
+      "p_name": "Chess Set Wooden",
+      "category": 9,
+      "desc": "Handcrafted wooden chess set with folding board and storage.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 129,
+    "fields": {
+      "p_name": "Dart Board Electronic",
+      "category": 9,
+      "desc": "Digital dart board with automatic scoring and multiple games.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 130,
+    "fields": {
+      "p_name": "Playing Cards Deck",
+      "category": 9,
+      "desc": "Premium playing cards with plastic coating for durability.",
+      "price": "199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 131,
+    "fields": {
+      "p_name": "Building Blocks Set",
+      "category": 9,
+      "desc": "Colorful building blocks for creative construction and learning.",
+      "price": "999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 132,
+    "fields": {
+      "p_name": "Toy Kitchen Set",
+      "category": 9,
+      "desc": "Pretend play kitchen with utensils and food accessories.",
+      "price": "2199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 133,
+    "fields": {
+      "p_name": "Scrabble Board Game",
+      "category": 9,
+      "desc": "Classic word game for improving vocabulary and family fun.",
+      "price": "999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 134,
+    "fields": {
+      "p_name": "Rubik's Cube 3x3",
+      "category": 9,
+      "desc": "Original speed cube puzzle with smooth turning mechanism.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 135,
+    "fields": {
+      "p_name": "Video Game Console",
+      "category": 9,
+      "desc": "Portable gaming console with pre-loaded classic games.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 10,
+    "fields": {
+      "name": "Furniture"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 136,
+    "fields": {
+      "p_name": "Office Chair Ergonomic",
+      "category": 10,
+      "desc": "Adjustable office chair with lumbar support and breathable mesh.",
+      "price": "6999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 137,
+    "fields": {
+      "p_name": "Study Table Wooden",
+      "category": 10,
+      "desc": "Compact study table with drawer storage for home office.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 138,
+    "fields": {
+      "p_name": "Sofa Set 3-Seater",
+      "category": 10,
+      "desc": "Comfortable fabric sofa set with cushions for living room.",
+      "price": "24999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 139,
+    "fields": {
+      "p_name": "Dining Table 6-Seater",
+      "category": 10,
+      "desc": "Solid wood dining table with chairs for family meals.",
+      "price": "29999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 140,
+    "fields": {
+      "p_name": "Bookshelf 5-Tier",
+      "category": 10,
+      "desc": "Wooden bookshelf with multiple compartments for storage.",
+      "price": "3999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 141,
+    "fields": {
+      "p_name": "Wardrobe 3-Door",
+      "category": 10,
+      "desc": "Spacious wardrobe with mirror and hanging space for clothes.",
+      "price": "19999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 142,
+    "fields": {
+      "p_name": "Bed Frame Queen Size",
+      "category": 10,
+      "desc": "Solid wood queen bed frame with headboard and storage.",
+      "price": "15999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 143,
+    "fields": {
+      "p_name": "Coffee Table Glass Top",
+      "category": 10,
+      "desc": "Modern coffee table with tempered glass and wooden base.",
+      "price": "5999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 144,
+    "fields": {
+      "p_name": "Recliner Chair Leather",
+      "category": 10,
+      "desc": "Luxury recliner with adjustable positions and padded armrests.",
+      "price": "18999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 145,
+    "fields": {
+      "p_name": "TV Stand Modern",
+      "category": 10,
+      "desc": "Contemporary TV unit with cable management and storage drawers.",
+      "price": "7999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 146,
+    "fields": {
+      "p_name": "Shoe Rack 3-Tier",
+      "category": 10,
+      "desc": "Metal shoe organizer with space for 12-15 pairs of shoes.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 147,
+    "fields": {
+      "p_name": "Dressing Table Mirror",
+      "category": 10,
+      "desc": "Elegant dressing table with mirror and storage drawers.",
+      "price": "8999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 148,
+    "fields": {
+      "p_name": "Bar Stool Set of 2",
+      "category": 10,
+      "desc": "Adjustable height bar stools with cushioned seats and footrest.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 149,
+    "fields": {
+      "p_name": "Chest of Drawers",
+      "category": 10,
+      "desc": "4-drawer chest with smooth glide rails for bedroom storage.",
+      "price": "9999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 150,
+    "fields": {
+      "p_name": "Bean Bag XXL",
+      "category": 10,
+      "desc": "Giant bean bag with premium fabric cover for relaxation.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 11,
+    "fields": {
+      "name": "Jewelry"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 151,
+    "fields": {
+      "p_name": "Gold Necklace 22K",
+      "category": 11,
+      "desc": "Traditional 22K gold necklace with intricate design work.",
+      "price": "45999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 152,
+    "fields": {
+      "p_name": "Diamond Earrings",
+      "category": 11,
+      "desc": "Elegant diamond stud earrings in white gold setting.",
+      "price": "25999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 153,
+    "fields": {
+      "p_name": "Silver Bracelet",
+      "category": 11,
+      "desc": "Sterling silver bracelet with adjustable chain closure.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 154,
+    "fields": {
+      "p_name": "Pearl Necklace String",
+      "category": 11,
+      "desc": "Classic freshwater pearl necklace with gold-plated clasp.",
+      "price": "5999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 155,
+    "fields": {
+      "p_name": "Gold Ring Plain Band",
+      "category": 11,
+      "desc": "Simple 18K gold band ring for everyday wear.",
+      "price": "8999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 156,
+    "fields": {
+      "p_name": "Engagement Ring Diamond",
+      "category": 11,
+      "desc": "Stunning solitaire diamond engagement ring in platinum.",
+      "price": "75999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 157,
+    "fields": {
+      "p_name": "Pendant Locket Gold",
+      "category": 11,
+      "desc": "Heart-shaped gold locket pendant with photo insert.",
+      "price": "6999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 158,
+    "fields": {
+      "p_name": "Bangles Set Gold Plated",
+      "category": 11,
+      "desc": "Set of 4 gold-plated bangles with decorative patterns.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 159,
+    "fields": {
+      "p_name": "Anklet Silver Chain",
+      "category": 11,
+      "desc": "Delicate silver anklet with charm attachments.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 160,
+    "fields": {
+      "p_name": "Nose Pin Diamond",
+      "category": 11,
+      "desc": "Elegant diamond nose pin in screw back design.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 161,
+    "fields": {
+      "p_name": "Brooch Vintage Style",
+      "category": 11,
+      "desc": "Antique-style brooch with colored gemstones.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 162,
+    "fields": {
+      "p_name": "Cufflinks Silver",
+      "category": 11,
+      "desc": "Classic silver cufflinks for formal shirt wear.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 163,
+    "fields": {
+      "p_name": "Toe Rings Silver Pair",
+      "category": 11,
+      "desc": "Traditional silver toe rings with carved designs.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 164,
+    "fields": {
+      "p_name": "Chain Gold 18K",
+      "category": 11,
+      "desc": "Thin 18K gold chain necklace suitable for pendants.",
+      "price": "12999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 165,
+    "fields": {
+      "p_name": "Gemstone Ring Ruby",
+      "category": 11,
+      "desc": "Natural ruby gemstone ring with gold band and side stones.",
+      "price": "35999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 12,
+    "fields": {
+      "name": "Automobile Accessories"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 166,
+    "fields": {
+      "p_name": "Car Seat Covers Leather",
+      "category": 12,
+      "desc": "Premium leather seat covers with cushioned padding for comfort.",
+      "price": "3999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 167,
+    "fields": {
+      "p_name": "Dash Camera HD",
+      "category": 12,
+      "desc": "1080P dash cam with night vision and loop recording.",
+      "price": "2999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 168,
+    "fields": {
+      "p_name": "Car Vacuum Cleaner",
+      "category": 12,
+      "desc": "Portable car vacuum with strong suction and HEPA filter.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 169,
+    "fields": {
+      "p_name": "GPS Navigation System",
+      "category": 12,
+      "desc": "Touchscreen GPS with real-time traffic updates and voice guidance.",
+      "price": "5999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 170,
+    "fields": {
+      "p_name": "Car Air Purifier",
+      "category": 12,
+      "desc": "Ionic air purifier removes odors and allergens from car interior.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 171,
+    "fields": {
+      "p_name": "Floor Mats Rubber",
+      "category": 12,
+      "desc": "All-weather rubber floor mats with anti-slip backing.",
+      "price": "1199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 172,
+    "fields": {
+      "p_name": "Phone Holder Magnetic",
+      "category": 12,
+      "desc": "360-degree rotating magnetic phone mount for dashboard.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 173,
+    "fields": {
+      "p_name": "Car Charger Dual USB",
+      "category": 12,
+      "desc": "Fast charging dual USB car charger with LED indicator.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 174,
+    "fields": {
+      "p_name": "Steering Wheel Cover",
+      "category": 12,
+      "desc": "Comfortable grip steering cover in leather finish.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 175,
+    "fields": {
+      "p_name": "Tire Pressure Gauge Digital",
+      "category": 12,
+      "desc": "Digital tire pressure monitor with LCD display and flashlight.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 176,
+    "fields": {
+      "p_name": "Jump Starter Portable",
+      "category": 12,
+      "desc": "Compact jump starter with power bank function for emergencies.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 177,
+    "fields": {
+      "p_name": "Car Perfume Air Freshener",
+      "category": 12,
+      "desc": "Long-lasting car perfume with elegant fragrance options.",
+      "price": "299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 178,
+    "fields": {
+      "p_name": "Rear View Mirror Camera",
+      "category": 12,
+      "desc": "Backup camera with parking sensors and night vision.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 179,
+    "fields": {
+      "p_name": "Sun Shade Windshield",
+      "category": 12,
+      "desc": "Foldable sunshade protects car interior from UV rays.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 180,
+    "fields": {
+      "p_name": "Emergency Kit Car",
+      "category": 12,
+      "desc": "Complete roadside emergency kit with tools and first aid.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 13,
+    "fields": {
+      "name": "Kitchen Appliances"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 181,
+    "fields": {
+      "p_name": "Pressure Cooker 5L",
+      "category": 13,
+      "desc": "Stainless steel pressure cooker with safety valve system.",
+      "price": "1899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 182,
+    "fields": {
+      "p_name": "Non-Stick Cookware Set",
+      "category": 13,
+      "desc": "7-piece non-stick cookware set with glass lids.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 183,
+    "fields": {
+      "p_name": "Electric Rice Cooker",
+      "category": 13,
+      "desc": "Multi-function rice cooker with keep-warm feature.",
+      "price": "2299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 184,
+    "fields": {
+      "p_name": "Blender 500W",
+      "category": 13,
+      "desc": "Powerful blender with 3 jars for smoothies and grinding.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 185,
+    "fields": {
+      "p_name": "Toaster 4-Slice",
+      "category": 13,
+      "desc": "Automatic pop-up toaster with adjustable browning control.",
+      "price": "1599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 186,
+    "fields": {
+      "p_name": "Food Processor Multi-Function",
+      "category": 13,
+      "desc": "Versatile food processor for chopping, slicing, and kneading.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 187,
+    "fields": {
+      "p_name": "Knife Set 6-Piece",
+      "category": 13,
+      "desc": "Professional chef knife set with wooden block stand.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 188,
+    "fields": {
+      "p_name": "Cutting Board Bamboo",
+      "category": 13,
+      "desc": "Eco-friendly bamboo cutting board with juice groove.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 189,
+    "fields": {
+      "p_name": "Storage Container Set",
+      "category": 13,
+      "desc": "Airtight food storage containers in various sizes.",
+      "price": "1299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 190,
+    "fields": {
+      "p_name": "Kitchen Scale Digital",
+      "category": 13,
+      "desc": "Precision kitchen scale with tare function for accurate measuring.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 191,
+    "fields": {
+      "p_name": "Spice Rack Rotating",
+      "category": 13,
+      "desc": "16-jar rotating spice organizer with labeled containers.",
+      "price": "1199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 192,
+    "fields": {
+      "p_name": "Dish Rack Stainless Steel",
+      "category": 13,
+      "desc": "2-tier dish drying rack with draining tray.",
+      "price": "1499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 193,
+    "fields": {
+      "p_name": "Kettle Whistling",
+      "category": 13,
+      "desc": "Stainless steel whistling kettle for stovetop use.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 194,
+    "fields": {
+      "p_name": "Colander Strainer Set",
+      "category": 13,
+      "desc": "Nested colander set in 3 sizes for washing and draining.",
+      "price": "699.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 195,
+    "fields": {
+      "p_name": "Measuring Cups Spoons",
+      "category": 13,
+      "desc": "Stainless steel measuring cups and spoons set.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 14,
+    "fields": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 196,
+    "fields": {
+      "p_name": "Notebook A4 Ruled",
+      "category": 14,
+      "desc": "Premium quality ruled notebook with 200 pages.",
+      "price": "199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 197,
+    "fields": {
+      "p_name": "Pen Set Gel 10-Pack",
+      "category": 14,
+      "desc": "Smooth writing gel pens in assorted colors.",
+      "price": "249.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 198,
+    "fields": {
+      "p_name": "Pencil Box Metal",
+      "category": 14,
+      "desc": "Durable metal pencil box with compartments.",
+      "price": "149.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 199,
+    "fields": {
+      "p_name": "Sticky Notes Pack",
+      "category": 14,
+      "desc": "Colorful sticky notes in multiple sizes for reminders.",
+      "price": "299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 200,
+    "fields": {
+      "p_name": "Highlighter Markers Set",
+      "category": 14,
+      "desc": "6-color highlighter set with chisel tip.",
+      "price": "199.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 201,
+    "fields": {
+      "p_name": "Stapler Heavy Duty",
+      "category": 14,
+      "desc": "Metal stapler with 50-sheet capacity and staple remover.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 202,
+    "fields": {
+      "p_name": "File Folder Set 12-Pack",
+      "category": 14,
+      "desc": "Plastic file folders for document organization.",
+      "price": "349.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 203,
+    "fields": {
+      "p_name": "Scissors Stainless Steel",
+      "category": 14,
+      "desc": "Sharp office scissors with comfortable grip handles.",
+      "price": "149.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 204,
+    "fields": {
+      "p_name": "Ruler 30cm Metal",
+      "category": 14,
+      "desc": "Stainless steel ruler with precise markings.",
+      "price": "99.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 205,
+    "fields": {
+      "p_name": "Eraser White Pack of 5",
+      "category": 14,
+      "desc": "Non-toxic white erasers for clean erasing.",
+      "price": "79.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 206,
+    "fields": {
+      "p_name": "Glue Stick 20g",
+      "category": 14,
+      "desc": "Washable glue stick for paper and cardboard.",
+      "price": "49.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 207,
+    "fields": {
+      "p_name": "Whiteboard Marker Set",
+      "category": 14,
+      "desc": "Dry-erase markers in 4 colors with built-in eraser.",
+      "price": "299.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 208,
+    "fields": {
+      "p_name": "Diary Planner 2026",
+      "category": 14,
+      "desc": "Annual planner with monthly and weekly layouts.",
+      "price": "399.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 209,
+    "fields": {
+      "p_name": "Paper Clips Box 100pcs",
+      "category": 14,
+      "desc": "Metal paper clips in assorted sizes.",
+      "price": "99.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 210,
+    "fields": {
+      "p_name": "Calculator Scientific",
+      "category": 14,
+      "desc": "Scientific calculator with 240+ functions for students.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 15,
+    "fields": {
+      "name": "Musical Instruments"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 211,
+    "fields": {
+      "p_name": "Acoustic Guitar 6-String",
+      "category": 15,
+      "desc": "Full-size acoustic guitar with steel strings and carrying bag.",
+      "price": "5999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 212,
+    "fields": {
+      "p_name": "Keyboard 61-Key",
+      "category": 15,
+      "desc": "Digital keyboard with built-in speakers and learning mode.",
+      "price": "7999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 213,
+    "fields": {
+      "p_name": "Tabla Set Professional",
+      "category": 15,
+      "desc": "Handcrafted tabla pair with cushions and carrying case.",
+      "price": "8999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 214,
+    "fields": {
+      "p_name": "Harmonium Portable",
+      "category": 15,
+      "desc": "Compact harmonium with 42 keys and 3 1/4 octaves.",
+      "price": "6499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 215,
+    "fields": {
+      "p_name": "Drum Set 5-Piece",
+      "category": 15,
+      "desc": "Complete drum kit with cymbals, throne, and drumsticks.",
+      "price": "24999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 216,
+    "fields": {
+      "p_name": "Ukulele Soprano",
+      "category": 15,
+      "desc": "Beginner-friendly soprano ukulele with nylon strings.",
+      "price": "1999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 217,
+    "fields": {
+      "p_name": "Flute Bamboo",
+      "category": 15,
+      "desc": "Traditional bamboo flute with clear tone quality.",
+      "price": "899.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 218,
+    "fields": {
+      "p_name": "Violin 4/4 Full Size",
+      "category": 15,
+      "desc": "Student violin with bow, rosin, and hard case.",
+      "price": "4999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 219,
+    "fields": {
+      "p_name": "Microphone Professional",
+      "category": 15,
+      "desc": "Dynamic vocal microphone with XLR cable and stand.",
+      "price": "3499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 220,
+    "fields": {
+      "p_name": "Music Stand Adjustable",
+      "category": 15,
+      "desc": "Foldable music stand with carrying bag.",
+      "price": "799.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 221,
+    "fields": {
+      "p_name": "Cajon Drum Box",
+      "category": 15,
+      "desc": "Wooden cajon percussion instrument with snare effect.",
+      "price": "3999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 222,
+    "fields": {
+      "p_name": "Saxophone Alto",
+      "category": 15,
+      "desc": "Eb alto saxophone with case, mouthpiece, and reeds.",
+      "price": "18999.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 223,
+    "fields": {
+      "p_name": "Tambourine Hand Percussion",
+      "category": 15,
+      "desc": "10-inch tambourine with double row jingles.",
+      "price": "599.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 224,
+    "fields": {
+      "p_name": "Guitar Tuner Digital",
+      "category": 15,
+      "desc": "Clip-on chromatic tuner for all string instruments.",
+      "price": "499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 225,
+    "fields": {
+      "p_name": "Piano Stool Adjustable",
+      "category": 15,
+      "desc": "Height-adjustable piano bench with padded seat.",
+      "price": "2499.00",
+      "date": "2026-02-18T08:35:02.493300Z"
+    }
+  }
+]

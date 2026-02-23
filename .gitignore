@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+venv/
+env/
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Docker
+*.log
+docker-data/
+mysql-data/
+elasticsearch-data/
+
+# Node
+node_modules/
+build/
+dist/
+
+# OS
+.DS_Store
